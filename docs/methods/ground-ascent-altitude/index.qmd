@@ -1,0 +1,41 @@
+---
+layout: default
+title: "Ground. Ascent. Altitude.™"
+---
+
+# Ground. Ascent. Altitude.™
+
+**In active use. Named and elevated: July 28, 2026.**
+
+---
+
+## What It Is
+
+Ground. Ascent. Altitude.™ (GAA) is the three-stage developmental structure that the [Elevation Grid™](../elevation-grid/)'s nine positions are organized under. The Grid and GAA are the same architecture at two resolutions: the Grid gives a coordinate — where a system is operating right now — and GAA gives the row that coordinate sits in, and what that row's job is.
+
+## The Three Stages
+
+**Ground** (Row 1): Steady the ground under your feet.
+
+**Ascent** (Row 2): Build something stronger — and keep climbing.
+
+**Altitude** (Row 3): Make it last, even under real pressure.
+
+**The recursive rule:** dropping from Altitude back toward Ground under new load — a serious injury, a major disruption, a system failure — is not failure. It is the architecture working as designed.
+
+## Where It Sits
+
+> The Parate Process™ clears and prepares the pathway.
+> Ground. Ascent. Altitude.™ builds what must hold.
+
+GAA is not the property of a single product or cohort.
+
+## Origin
+
+The structure was in use before it had this name: it appears in print in February 2026, published in the Elevation Grid™ paper as the row organization under that framework's nine positions. July 28, 2026 is when it was named and elevated to a first-class component — not the date it was created.
+
+Published source: [The Elevation Grid v1.1](https://doi.org/10.5281/zenodo.18790842).
+
+---
+
+*Aaron M. Slusher · ORCID 0009-0000-9923-3207*

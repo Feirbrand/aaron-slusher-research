@@ -24,7 +24,7 @@ The work began as a pattern of practice before it became a set of named framewor
 ---
 
 ### Elevation Grid™ v1.1
-*Diagnostic instrument — where the system is within the architecture*
+*Coordinate map — locates where the system is within the architecture*
 **DOI:** [10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842) · Published via synoeticos-public · [Read →](methods/elevation-grid/index.qmd)
 
 ---
@@ -36,8 +36,42 @@ The work began as a pattern of practice before it became a set of named framewor
 ---
 
 ### Adapted Architecture
-*Output state — the structure built from what is actually present*
+*Governing design principle and output state: start with what is real, and let the problem determine the tool*
 Open-use descriptor · Not trademarked · [Read →](methods/adapted-architecture/index.qmd)
+
+> Adapted does not mean less. It means built from what is real.
+
+---
+
+### Adaptive Coherence
+*Whether an adapted structure holds access, capacity, and integrity under pressure*
+Orientation only · [Read →](methods/adaptive-coherence/index.qmd)
+
+---
+
+### The Parate Process™
+*Pathway-clearing method — clears and prepares an obstructed pathway*
+Active use · [Read →](methods/parate-process/index.qmd)
+
+---
+
+### Ground. Ascent. Altitude.™
+*Developmental system — the Elevation Grid at row resolution*
+Active use · [Read →](methods/ground-ascent-altitude/index.qmd)
+
+---
+
+## Cross-Substrate
+
+### Tacit-to-Technical Transduction™ (TTT)
+*Two-way transduction between practitioner pattern intelligence and technical architecture*
+Public · [Read →](cross-substrate/ttt/index.qmd)
+
+---
+
+### UNICA
+*Theoretical cross-substrate thesis*
+Orientation only · [Read →](cross-substrate/unica/index.qmd)
 
 ---
 

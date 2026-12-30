@@ -2,7 +2,7 @@
 
 Neural Formation Architecture (NFA) is the public architecture for understanding how adaptive systems form, fracture, and recover under pressure.
 
-The work comes from a lifetime of applied performance practice across elite athletics, adaptive sport, neurotrauma, and combat sport — cross-validated against AI system behavior in hundreds of documented system failures and recoveries.
+The work comes from a lifetime of applied performance practice across elite athletics, adaptive sport, neurotrauma, and combat sport, compared with AI system behavior observed in documented system failures and recoveries. The comparison is structural; it does not show that human and AI systems share a mechanism.
 
 NFA answers one question: what does pressure take first, and how do you get it back?
 
@@ -26,10 +26,14 @@ That distinction matters. Without it, anyone arriving here has to guess which pi
 | [The Parate Process™](../parate-process/) | Clears and prepares a blocked pathway | Pathway-clearing method |
 | [Neural Access Method™](../neural-access-method/) | Transmits the intervention through the cleared pathway | Transmission protocol |
 | [Adapted Architecture](../adapted-architecture/) | What forms when the system is built from what is real | Governing design principle + output state |
-| [Tacit-to-Technical Transduction™ (TTT)](../../cross-substrate/ttt/) | Two-way transduction between practitioner pattern intelligence and technical architecture — technical research routes through VGS | Bridge / transduction |
-| [Mechanisms](#mechanisms) | The validated causal units underneath all of it | — |
+| [Adaptive Coherence](../adaptive-coherence/) | Whether an adapted structure holds under pressure | Output state |
+| [Tacit-to-Technical Transduction™ (TTT)](../../cross-substrate/ttt/) | Two-way transduction between practitioner pattern intelligence and technical architecture | Bridge / transduction |
+| [UNICA](../../cross-substrate/unica/) | Theoretical cross-substrate thesis, orthogonal to the objects above; not a proof | Theoretical foundation |
+| [Mechanisms](#mechanisms) | Named process models underneath the architecture | — |
 
-**How the jobs sequence.** Parate clears the pathway. NAM transmits through it. GAA builds what has to hold. Neuroformation explains why any of it works. The Grid says where you are while it happens.
+**How the jobs relate.** Parate clears the pathway. NAM transmits through it. GAA builds what has to hold. Neuroformation explains why any of it works. The Grid says where you are while it happens.
+
+> Adapted does not mean less. It means built from what is real.
 
 **The governing rule:** *Architecture fixed. Vocabulary flexes.* The same structure carries across human performance, AI systems, and formation work. The words change to fit the room. The structure underneath does not.
 
@@ -37,9 +41,9 @@ That distinction matters. Without it, anyone arriving here has to guess which pi
 
 ## Mechanisms
 
-Mechanisms are the validated causal units of NFA. Each one explains a specific process by which adaptive systems route signal, form habits, fracture under load, or recover. They are named, repeatable, cross-substrate patterns — confirmed across human performance, AI systems, and organizational contexts.
+Mechanisms are NFA's named process models. Each describes how adaptive systems may route signal, form habits, fracture under load, or recover. They begin as practitioner-derived patterns, and each chapter states its own evidence, evidence limits, and claim ceiling.
 
-Each one is a mechanism that has been investigated and hardened in ASFA and promoted into NFA. "Locked" below means it has cleared that bar; "Provisional" means it's still being tested.
+Each one has been investigated in ASFA and promoted into NFA. "Locked" is a project designation: it means a mechanism has cleared the project's own promotion bar. It is not independent experimental validation, and it does not establish biological or AI equivalence. "Provisional" means a mechanism is still being tested.
 
 Each mechanism carries an **NFA Layer** field identifying where it operates within the architecture.
 
@@ -47,7 +51,7 @@ Each mechanism carries an **NFA Layer** field identifying where it operates with
 
 ### Locked Mechanisms
 
-These have passed full validation — repeated observation, cross-context confirmation, boundary testing, and at least one external convergence.
+These carry the Locked designation: repeated observation, cross-context review, boundary testing, and at least one external convergence. An external convergence is related outside work, not a validation of the mechanism.
 
 | Mechanism | What it explains |
 |---|---|

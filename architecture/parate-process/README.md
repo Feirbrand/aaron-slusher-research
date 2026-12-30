@@ -1,7 +1,6 @@
 # The Parate Process™
 
-**Status:** In active use. White paper in preparation.
-**First public use:** July 27, 2026
+**Status:** In active use.
 **Object class:** Pathway-clearing method. A first-class member of the NFA family.
 **Part of:** [Neural Formation Architecture](../neural-formation-architecture/)
 
@@ -14,11 +13,11 @@
 **Its question:** How do we stop being carried by the cascade, regain footing, remove or bypass the obstruction, and prepare the route?
 **Its output:** A cleared, ready pathway.
 
-Capability that is out of reach is not capability that is gone — the capability is present but obstructed. Parate is the work of clearing and preparing the pathway back to it.
+**Out of Reach** is broader than Parate. What matters can be out of reach because a capability is present but obstructed, has degraded or been lost, never formed, or because circumstances changed. Parate addresses one of these: an actual obstruction to a capability that is still present. A missing capability has to be built, not cleared. Interruption applies only when a harmful pattern calls for it, and normal effort or fatigue is not by itself an obstruction. Not every goal needs Parate.
 
-## The sequence
+## The broader movement
 
-**Out of Reach → Pathway → Unlock → Execute**
+**Out of Reach → Pathway → Unlock → Execute** is the broader movement. The Parate Process clears and prepares the pathway within it.
 
 ## What's in the Name
 
@@ -54,7 +53,7 @@ Parate descends from an earlier working name, Pressure Access Method (PAM), thro
 > The Parate Process™ clears and prepares the pathway.
 > Ground. Ascent. Altitude.™ builds what must hold.
 
-Parate runs under any application built on this architecture — not exclusive to a single product or cohort. Like every NFA component, it operates inside adaptive cognition infrastructure (ACI) — the domain descriptor for how human, organizational, and human-AI systems preserve coherence and execution under load.
+Any application built on this architecture can use Parate when the task calls for it. It is not exclusive to a single product or cohort. Like every NFA component, it operates inside adaptive cognition infrastructure (ACI), the domain descriptor for how human, organizational, and human-AI systems preserve coherence and execution under load.
 
 ## What Parate is not
 
@@ -67,14 +66,6 @@ Parate runs under any application built on this architecture — not exclusive t
 **Correct form:** The Parate Process™. Never "Parate Method" — *Method* belongs to Neural Access Method™.
 
 **Note:** *The Parate Process* is also the name of Aaron Slusher's newsletter. Same brand, different register — the newsletter carries this methodology's name; it is not the methodology itself.
-
----
-
-## Paper
-
-**Forthcoming.** DOI will be issued through Zenodo on publication, following the same pattern as [Neuroformation™ v1.0](https://doi.org/10.5281/zenodo.19197818).
-
-Full etymology, structure, and cross-domain application appear there. This page exists to establish the dated public record.
 
 ---
 

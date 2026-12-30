@@ -39,17 +39,22 @@ Some underlying research substrates remain unpublished for safety, IP, and devel
 
 ## Architecture
 
+Read it as a website: [feirbrand.github.io/aaron-slusher-research](https://feirbrand.github.io/aaron-slusher-research/)
+
 | Area | Public Frame | Status |
 |---|---|---|
-| Architecture container | Neural Formation Architecture | Active |
-| Governing methodology | Neuroformation™ | Published · [DOI: 10.5281/zenodo.19197818](https://doi.org/10.5281/zenodo.19197818) |
-| Coordinate framework | Elevation Grid™ | Published · [DOI: 10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842) |
-| Transmission protocol | Neural Access Method™ | Published · [DOI: 10.5281/zenodo.20420366](https://doi.org/10.5281/zenodo.20420366) |
-| Pathway-clearing method | The Parate Process™ | Active |
-| Developmental system | Ground. Ascent. Altitude.™ | Active |
-| Governing design principle + output state | Adapted Architecture | Open-use descriptor · not trademarked |
-| Bridge / transduction | Tacit-to-Technical Transduction™ (TTT) | Public |
-| Cross-substrate thesis | UNICA | Staged public |
+| Architecture container | [Neural Formation Architecture](architecture/neural-formation-architecture/) | Active |
+| Governing methodology | [Neuroformation™](architecture/neuroformation/) | Published · [DOI: 10.5281/zenodo.19197818](https://doi.org/10.5281/zenodo.19197818) |
+| Coordinate framework | [Elevation Grid™](architecture/elevation-grid/) | Published · [DOI: 10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842) |
+| Transmission protocol | [Neural Access Method™](architecture/neural-access-method/) | Published · [DOI: 10.5281/zenodo.20420366](https://doi.org/10.5281/zenodo.20420366) |
+| Pathway-clearing method | [The Parate Process™](architecture/parate-process/) | Active |
+| Developmental system | [Ground. Ascent. Altitude.™](architecture/ground-ascent-altitude/) | Active |
+| Governing design principle + output state | [Adapted Architecture](architecture/adapted-architecture/) | Open-use descriptor · not trademarked |
+| Output state | [Adaptive Coherence](architecture/adaptive-coherence/) | Orientation only |
+| Bridge / transduction | [Tacit-to-Technical Transduction™ (TTT)](cross-substrate/ttt/) | Public |
+| Cross-substrate thesis | [UNICA](cross-substrate/unica/) | Public · theoretical |
+
+> Adapted does not mean less. It means built from what is real.
 
 Architecture is never a seller and never sits in a table with the brands as if it were one — it's what the brands apply, not a peer to them. See below for where the work reaches people.
 
@@ -78,10 +83,11 @@ aaron-slusher-research/
 │   ├── neural-access-method/
 │   ├── parate-process/
 │   ├── ground-ascent-altitude/
-│   └── adapted-architecture/
+│   ├── adapted-architecture/
+│   └── adaptive-coherence/
 ├── cross-substrate/
 │   ├── ttt/                    ← cross-substrate transduction, filed here not in architecture/
-│   └── unica/                  ← to follow
+│   └── unica/
 ├── docs/                       ← Quarto site (GitHub Pages source)
 │   ├── archive/
 │   ├── assets/

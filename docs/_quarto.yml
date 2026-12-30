@@ -13,12 +13,24 @@ website:
         menu:
           - href: methods/adapted-architecture/index.qmd
             text: Adapted Architecture
+          - href: methods/adaptive-coherence/index.qmd
+            text: Adaptive Coherence
           - href: methods/neuroformation/index.qmd
             text: Neuroformation™
           - href: methods/elevation-grid/index.qmd
             text: Elevation Grid™
+          - href: methods/ground-ascent-altitude/index.qmd
+            text: Ground. Ascent. Altitude.™
           - href: methods/neural-access-method/index.qmd
             text: Neural Access Method™
+          - href: methods/parate-process/index.qmd
+            text: The Parate Process™
+      - text: Cross-Substrate
+        menu:
+          - href: cross-substrate/ttt/index.qmd
+            text: Tacit-to-Technical Transduction™
+          - href: cross-substrate/unica/index.qmd
+            text: UNICA
       - text: Papers
         menu:
           - href: nam/index.qmd

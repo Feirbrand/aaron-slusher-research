@@ -1,0 +1,35 @@
+---
+layout: default
+title: "Adaptive Coherence"
+---
+
+# Adaptive Coherence
+
+**Public orientation page.**
+
+---
+
+## What It Is
+
+Adaptive Coherence asks whether a structure that has already been built can preserve access, capacity, and integrity under pressure.
+
+**Adapted Architecture is the structure built from present constraints. Adaptive Coherence is the ability of that structure to hold under pressure.** It runs after Adapted Architecture produces a structure — sequential, never the same claim as AA itself.
+
+## What It Is Not
+
+- Not resilience engineering
+- Not robustness, a build spec, or a validated test
+- Not a peer framework to Adapted Architecture — it presupposes AA already exists
+- Not a methodology, coordinate map, or transmission protocol
+
+## Illustration
+
+A training setup is adapted so that an athlete can perform a movement in a quiet session. Adaptive Coherence asks the next question: when the session gets faster, longer, or louder, can the athlete still reach that movement, have the capacity for it, and keep it intact? This is an illustration, not a case record or a test.
+
+## Related
+
+- [Adapted Architecture](../adapted-architecture/index.qmd)
+
+---
+
+*Aaron M. Slusher · ORCID 0009-0000-9923-3207*

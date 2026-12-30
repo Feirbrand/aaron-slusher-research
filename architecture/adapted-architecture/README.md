@@ -1,6 +1,16 @@
 # Adapted Architecture
 
-**Open-use descriptor. Released April 21, 2026. Intentionally not trademarked.**
+**Governing design principle and output state. Open-use descriptor. Released April 21, 2026. Intentionally not trademarked.**
+
+> Adapted does not mean less. It means built from what is real.
+
+---
+
+## Governing design principle
+
+Start with what is real. Read the person or system, the task, the environment, and the current state. Preserve what matters, then select, build, simplify, sequence, and adapt the work around present terrain. The problem gets to determine the tool.
+
+The structure that results is the output state. It becomes part of the current terrain and is read again when the person, task, or environment changes.
 
 ---
 
@@ -19,11 +29,15 @@ This applies to:
 
 ---
 
+Whether that structure holds under pressure is a separate question: see [Adaptive Coherence](../adaptive-coherence/).
+
+---
+
 ## Why It's Not Trademarked
 
 Adapted Architecture is intentionally available. It is a descriptor, not a product. Anyone working with adaptive systems — rehab clinicians, coaches, teachers, IEP teams, AI safety practitioners, researchers — can use it.
 
-The underlying methodology (how Adapted Architecture is built, mapped, and accessed) is Neuroformation™, which is protected. The outcome frame is open.
+Neuroformation™ explains formation, the Elevation Grid™ locates, and Neural Access Method™ transmits; each of those carries its own claimed mark. The design principle and its name are open.
 
 ---
 
@@ -46,19 +60,16 @@ Each field had the observation. None had bridged it to the others, and none had 
 
 ## Relationship to Other Objects
 
-```
-Adapted Architecture   ← output state (what the system is building)
-        ↑
-Ground. Ascent. Altitude.™   ← what gets built once the pathway is clear
-        ↑
-The Parate Process™    ← clears and prepares the pathway
-        ↑
-Neuroformation™        ← methodology (how it forms and holds)
-        ↑
-Elevation Grid™        ← coordinate map (where the system is now)
-        ↑
-Neural Access Method™  ← intervention (how to access and shift it)
-```
+These are not sequential steps. Each object answers a different question and produces a different thing:
+
+| Object | Core question | Produces |
+|---|---|---|
+| Neuroformation™ | Why does formation happen? | Method principles |
+| Elevation Grid™ | Where is the system operating, and where does obstruction appear? | A location on the map |
+| Neural Access Method™ | How does a usable correction get through? | An intervention delivered |
+| The Parate Process™ | How is the pathway cleared and prepared? | A cleared, ready pathway |
+| Ground. Ascent. Altitude.™ | How is capacity stabilized, built, and integrated? | Built, load-bearing capacity |
+| Adapted Architecture | What should be built from the actual terrain? | A structure fitted to present constraints |
 
 ---
 

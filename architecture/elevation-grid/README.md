@@ -1,16 +1,20 @@
 # Elevation Grid™
 
-**Published methodology. DOI: [10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842)**
+**Published coordinate framework. DOI: [10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842)**
 
 ---
 
 ## What It Is
 
-Elevation Grid™ is the coordinate instrument within Neural Formation Architecture. It maps where an adaptive system currently sits across the five-layer architecture, identifies where formation is holding and where it is breaking, and provides coordinates for intervention.
+Elevation Grid™ is the coordinate instrument within Neural Formation Architecture. It maps where an adaptive system currently sits across the five-layer architecture, identifies where formation is holding and where it is breaking, and locates where a correction may be needed.
 
 The Grid does not prescribe what to do. It tells you where the system is. The Neural Access Method™ uses that location to determine how to reach it.
 
-The 3×3 structure maps nine positions across three performance states. Each position has observable behavioral markers, identifiable load signatures, and a corresponding access approach. The Grid works across biological and AI substrates — the same position coordinates appear in athletes under competitive pressure and AI systems under adversarial load.
+The 3×3 structure maps nine positions across three performance states. Each position has observable behavioral markers, identifiable load signatures, and a corresponding access approach. The Grid is also used to compare structure between athletes under competitive pressure and AI systems under adversarial load. That comparison is structural; it does not show that the two share coordinates or mechanisms.
+
+---
+
+The Grid and [Ground. Ascent. Altitude.™](../ground-ascent-altitude/) are one architecture at two resolutions: the Grid gives the coordinate, GAA gives the row.
 
 ---
 
@@ -25,21 +29,18 @@ Aaron M. Slusher · February 26, 2026
 
 ## Relationship to Other Methods
 
-Elevation Grid™ is the coordinate layer of the Neural Formation Architecture stack:
+These are not sequential steps. Each object answers a different question and produces a different thing. The task and the actual obstruction determine the approach.
 
-```
-Neural Formation Architecture  ← public architecture container
-        ↓
-Neuroformation™                ← methodology (how the system forms)
-        ↓
-Elevation Grid™                ← this coordinate (where the system is)
-        ↓
-Neural Access Method™          ← transmission protocol (how to shift it)
-        ↓
-Adapted Architecture           ← output state (what forms when rebuilt)
-```
+| Object | Core question | Produces |
+|---|---|---|
+| [Neuroformation™](../neuroformation/) | Why does formation happen? | Method principles |
+| [Elevation Grid™](../elevation-grid/) | Where is the system operating, and where does obstruction appear? | A location on the map |
+| [Neural Access Method™](../neural-access-method/) | How does a usable correction get through? | An intervention delivered |
+| [Adapted Architecture](../adapted-architecture/) | What should be built from the actual terrain? | A structure fitted to present constraints |
 
-The Elevation Grid's 3×3 structure maps isomorphically to the Synoetic OS™ 3×3 cognitive architecture documented in [synoeticos-public](https://github.com/Feirbrand/synoeticos-public) — comparable structure descriptions across different substrates. This comparison does not assert independent discovery or priority.
+> Adapted does not mean less. It means built from what is real.
+
+The Elevation Grid's 3×3 structure can be compared with the Synoetic OS™ 3×3 cognitive architecture documented in [synoeticos-public](https://github.com/Feirbrand/synoeticos-public). The comparison is of structure only. It does not establish that the substrates or their mechanisms are equivalent, and it does not assert independent discovery or priority.
 
 ---
 
@@ -56,7 +57,7 @@ Not included here:
 ---
 
 ## Protected Status
-Elevation Grid™ is a protected methodology mark of Aaron M. Slusher. The paper's registered publication record carries no creator affiliation and is licensed CC BY 4.0.
+Elevation Grid™ is a claimed common-law mark of Aaron M. Slusher, a coordinate framework. The paper's registered publication record carries no creator affiliation and is licensed CC BY 4.0.
 
 ---
 

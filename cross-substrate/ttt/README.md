@@ -1,8 +1,9 @@
 # Tacit-to-Technical Transduction™ (TTT)
 
-**Status:** Public. Full technical report in preparation.
+**Status:** Public.
 **Historical publication-record chronology:** Neuroformation naming-chain entry: March 14, 2026; NFA-component filing: May 19, 2026; *Instinct into Infrastructure* published: June 11, 2026 on aaronslusher.com (now The Parate Process). These project-record dates are not independent priority or first-use assertions.
 **Part of:** [Neural Formation Architecture](../../architecture/neural-formation-architecture/)
+**Related:** [Cross-Substrate](../) · [UNICA](../unica/)
 
 ---
 
@@ -27,7 +28,7 @@ It works in two modes:
 
 TTT converts. NAM delivers.
 
-**Routing and scope — two different facts.** TTT is a shared NFA-family object by architecture and identity, the same as every other component on this page. Its application scope is all three expressions of the work — human performance, AI systems, and formation work. Separately, its technical research and implementation route through VGS: applied AI frameworks, published research, the codex. That describes where technical research goes, not who TTT belongs to.
+**Routing and scope are two different facts.** TTT is a shared NFA-family object by architecture and identity, the same as every other component on this page. Its application scope is all three expressions of the work: human performance, AI systems, and formation work. Separately, its technical research lane is VGS. That is where technical research is worked, not a fixed publishing destination: each work's repository, affiliation, and license follow the work itself.
 
 ## What it is not
 
@@ -46,12 +47,6 @@ ASFA investigates and hardens candidate mechanisms; surviving material may be pr
 ## Further reading
 
 The historical publication record identifies *"Instinct into Infrastructure"* as the June 11, 2026 public essay on aaronslusher.com (now The Parate Process): [aaronslusher.com/p/instinct-into-infrastructure](https://www.aaronslusher.com/p/instinct-into-infrastructure)
-
-## Paper
-
-**Forthcoming.** DOI will be issued through Zenodo on publication, following the same pattern as [Neuroformation™ v1.0](https://doi.org/10.5281/zenodo.19197818).
-
----
 
 **Trademark notice:** ™ denotes a claimed common-law mark. No claim of federal registration is made or implied.
 

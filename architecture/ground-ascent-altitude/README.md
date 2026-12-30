@@ -1,6 +1,6 @@
 # Ground. Ascent. Altitude.™
 
-**Status:** In active use. White paper in preparation.
+**Status:** In active use.
 **First authorized use:** February 2026 — published in the Elevation Grid™ paper
 **Named and elevated:** July 28, 2026
 **Part of:** [Neural Formation Architecture](../neural-formation-architecture/)
@@ -15,11 +15,11 @@ The Grid and GAA are the same architecture at two resolutions. The Grid gives yo
 
 ## The three stages
 
-**Ground** — Row 1. Restore enough stability to function.
+**Ground** (Row 1): Steady the ground under your feet.
 
-**Ascent** — Row 2. Rebuild and strengthen the route.
+**Ascent** (Row 2): Build something stronger — and keep climbing.
 
-**Altitude** — Row 3. Integrate it so it holds under real, changing load.
+**Altitude** (Row 3): Make it last, even under real pressure.
 
 ## One system, one name
 
@@ -38,7 +38,7 @@ Dropping from Altitude back toward Ground under new load — a serious injury, a
 > The Parate Process™ clears and prepares the pathway.
 > Ground. Ascent. Altitude.™ builds what must hold.
 
-GAA runs under any application built on this architecture. It is not the property of a single product or cohort.
+GAA is not the property of a single product or cohort.
 
 Like every NFA component, it operates inside adaptive cognition infrastructure (ACI) — the same domain the whole architecture sits inside.
 
@@ -48,13 +48,7 @@ The structure was in use before it had this name. It appears in print in Februar
 
 July 28, 2026 was the date it was named and elevated to a first-class component — not the date it was created. The pattern was recognized, not invented.
 
----
-
-## Paper
-
-**Forthcoming.** DOI will be issued through Zenodo on publication, following the same pattern as [Neuroformation™ v1.0](https://doi.org/10.5281/zenodo.19197818).
-
-Full stage documentation, the Grid mapping, and cross-domain verification appear there. This page exists to establish the dated public record.
+Published source: [The Elevation Grid v1.1](https://doi.org/10.5281/zenodo.18790842).
 
 ---
 
