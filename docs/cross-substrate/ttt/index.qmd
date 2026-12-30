@@ -1,0 +1,37 @@
+---
+layout: default
+title: "Tacit-to-Technical Transduction™ (TTT)"
+---
+
+# Tacit-to-Technical Transduction™ (TTT)
+
+**Status:** Public.
+
+---
+
+## What It Is
+
+TTT is a two-way transduction framework. Forward, it explains how practitioner pattern intelligence — knowledge built through repeated direct observation rather than formal study — becomes technical or system architecture without losing the source. In reverse, it translates technical or AI-system behavior into pattern language an operator can read and test.
+
+**Forward transduction:** formed practitioner intelligence → explicit, testable architecture.
+**Reverse transduction:** technical or AI-system behavior → operator-readable candidate pattern language, for testing. A candidate to test, not a claim about mechanism.
+
+## Position in the Architecture
+
+TTT is filed under Cross-Substrate because its job is the crossing itself: practitioner intelligence to technical architecture and back. It can operate very early (origin mode, transducing formed practitioner judgment directly) and it does not run last.
+
+Its technical research and implementation route through VGS; its application scope spans all three expressions of the work (human performance, AI systems, formation work).
+
+## What It Is Not
+
+Not a claim that tacit knowledge is fully reducible to explicit rules. Not proof by analogy — a practitioner's analogy is a translation seed, not evidence on its own.
+
+---
+
+## Cross-Substrate Companion
+
+**UNICA** — a theoretical cross-substrate thesis, orthogonal to the architecture objects, on why the same structural pattern can appear across substrates without those substrates being identical. It is not a proof. See [UNICA](../unica/index.qmd).
+
+---
+
+*Aaron M. Slusher · ORCID 0009-0000-9923-3207*

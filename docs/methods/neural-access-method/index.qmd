@@ -11,21 +11,20 @@ title: "Neural Access Method™"
 
 ## What It Is
 
-Neural Access Method™ is the intervention protocol layer of the Adapted Architecture stack. It describes the specific techniques and processes used to access and shift an adaptive system's architecture.
+Neural Access Method™ is the transmission protocol: it carries a usable correction through. It describes the specific techniques and processes used to access and shift an adaptive system's architecture.
 
 ---
 
 ## Relationship to Other Methods
 
-```
-Adapted Architecture   ← outcome frame
-        ↑
-Neuroformation™        ← methodology
-        ↑
-Elevation Grid™        ← diagnostic
-        ↑
-Neural Access Method™  ← this intervention
-```
+These are not sequential steps. Each object answers a different question and produces a different thing:
+
+| Object | Core question | Produces |
+|---|---|---|
+| Neuroformation™ | Why does formation happen? | Method principles |
+| Elevation Grid™ | Where is the system operating, and where does obstruction appear? | A location on the map |
+| Neural Access Method™ | How does a usable correction get through? | An intervention delivered |
+| Adapted Architecture | What should be built from the actual terrain? | A structure fitted to present constraints |
 
 ---
 

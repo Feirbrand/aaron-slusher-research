@@ -1,6 +1,6 @@
 # The Parate Process™
 
-**Status:** In active use. White paper in preparation.
+**Status:** In active use.
 **First public use:** July 27, 2026
 **Object class:** Pathway-clearing method. A first-class member of the NFA family.
 **Part of:** [Neural Formation Architecture](../neural-formation-architecture/)
@@ -16,9 +16,9 @@
 
 Capability that is out of reach is not capability that is gone — the capability is present but obstructed. Parate is the work of clearing and preparing the pathway back to it.
 
-## The sequence
+## The broader movement
 
-**Out of Reach → Pathway → Unlock → Execute**
+**Out of Reach → Pathway → Unlock → Execute** is the broader movement. The Parate Process clears and prepares the pathway within it.
 
 ## What's in the Name
 
@@ -67,14 +67,6 @@ Parate runs under any application built on this architecture — not exclusive t
 **Correct form:** The Parate Process™. Never "Parate Method" — *Method* belongs to Neural Access Method™.
 
 **Note:** *The Parate Process* is also the name of Aaron Slusher's newsletter. Same brand, different register — the newsletter carries this methodology's name; it is not the methodology itself.
-
----
-
-## Paper
-
-**Forthcoming.** DOI will be issued through Zenodo on publication, following the same pattern as [Neuroformation™ v1.0](https://doi.org/10.5281/zenodo.19197818).
-
-Full etymology, structure, and cross-domain application appear there. This page exists to establish the dated public record.
 
 ---
 

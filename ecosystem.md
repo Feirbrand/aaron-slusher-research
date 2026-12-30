@@ -89,12 +89,12 @@ Each spoke repo keeps its own `PUBLICATIONS.md` listing only its own papers. A s
 
 ---
 
-## DOI Gate
+## Paper Folders
 
-A public folder in this repo earns its place only when:
+A paper folder is created only when:
 
 1. Permanent Zenodo DOI is issued
 2. Paper PDF + `CITATION.cff` + `README.md` exist in the folder
 3. `PUBLICATIONS.md` is updated
 
-No empty folders. No pre-announced content. Method overview pages may exist before DOI release when they describe the public stack.
+Architecture and method documentation does not require a paper or DOI.

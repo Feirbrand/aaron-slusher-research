@@ -24,19 +24,16 @@ Aaron M. Slusher · Achieve Peak Performance · March 24, 2026
 
 ## Relationship to Other Methods
 
-Neuroformation™ is the methodology layer of the Neural Formation Architecture stack:
+These are not sequential steps. Each object answers a different question and produces a different thing. The task and the actual obstruction determine the approach.
 
-```
-Neural Formation Architecture  ← public architecture container
-        ↓
-Neuroformation™                ← this methodology (how the system forms)
-        ↓
-Elevation Grid™                ← coordinate (where the system is)
-        ↓
-Neural Access Method™          ← transmission protocol (how to shift it)
-        ↓
-Adapted Architecture           ← output state (what forms when rebuilt)
-```
+| Object | Core question | Produces |
+|---|---|---|
+| [Neuroformation™](../neuroformation/) | Why does formation happen? | Method principles |
+| [Elevation Grid™](../elevation-grid/) | Where is the system operating, and where does obstruction appear? | A location on the map |
+| [Neural Access Method™](../neural-access-method/) | How does a usable correction get through? | An intervention delivered |
+| [Adapted Architecture](../adapted-architecture/) | What should be built from the actual terrain? | A structure fitted to present constraints |
+
+> Adapted does not mean less. It means built from what is real.
 
 The AI-resilience application of this methodology lives at [synoeticos-public](https://github.com/Feirbrand/synoeticos-public). That work operationalizes the same architecture for AI systems under adversarial pressure.
 

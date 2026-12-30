@@ -2,6 +2,8 @@
 
 **Open-use descriptor. Released April 21, 2026. Intentionally not trademarked.**
 
+> Adapted does not mean less. It means built from what is real.
+
 ---
 
 ## What It Is
@@ -16,6 +18,10 @@ This applies to:
 - Students with learning differences building around what their system actually does
 - AI systems maintaining identity and function under adversarial or degrading conditions
 - Any adaptive system under load
+
+---
+
+Whether that structure holds under pressure is a separate question: see [Adaptive Coherence](../adaptive-coherence/).
 
 ---
 
@@ -46,19 +52,16 @@ Each field had the observation. None had bridged it to the others, and none had 
 
 ## Relationship to Other Objects
 
-```
-Adapted Architecture   ← output state (what the system is building)
-        ↑
-Ground. Ascent. Altitude.™   ← what gets built once the pathway is clear
-        ↑
-The Parate Process™    ← clears and prepares the pathway
-        ↑
-Neuroformation™        ← methodology (how it forms and holds)
-        ↑
-Elevation Grid™        ← coordinate map (where the system is now)
-        ↑
-Neural Access Method™  ← intervention (how to access and shift it)
-```
+These are not sequential steps. Each object answers a different question and produces a different thing:
+
+| Object | Core question | Produces |
+|---|---|---|
+| Neuroformation™ | Why does formation happen? | Method principles |
+| Elevation Grid™ | Where is the system operating, and where does obstruction appear? | A location on the map |
+| Neural Access Method™ | How does a usable correction get through? | An intervention delivered |
+| The Parate Process™ | How is the pathway cleared and prepared? | A cleared, ready pathway |
+| Ground. Ascent. Altitude.™ | How is capacity stabilized, built, and integrated? | Built, load-bearing capacity |
+| Adapted Architecture | What should be built from the actual terrain? | A structure fitted to present constraints |
 
 ---
 

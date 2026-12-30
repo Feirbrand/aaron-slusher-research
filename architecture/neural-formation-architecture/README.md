@@ -26,10 +26,13 @@ That distinction matters. Without it, anyone arriving here has to guess which pi
 | [The Parate Process™](../parate-process/) | Clears and prepares a blocked pathway | Pathway-clearing method |
 | [Neural Access Method™](../neural-access-method/) | Transmits the intervention through the cleared pathway | Transmission protocol |
 | [Adapted Architecture](../adapted-architecture/) | What forms when the system is built from what is real | Governing design principle + output state |
+| [Adaptive Coherence](../adaptive-coherence/) | Whether an adapted structure holds under pressure | Output state |
 | [Tacit-to-Technical Transduction™ (TTT)](../../cross-substrate/ttt/) | Two-way transduction between practitioner pattern intelligence and technical architecture — technical research routes through VGS | Bridge / transduction |
 | [Mechanisms](#mechanisms) | The validated causal units underneath all of it | — |
 
-**How the jobs sequence.** Parate clears the pathway. NAM transmits through it. GAA builds what has to hold. Neuroformation explains why any of it works. The Grid says where you are while it happens.
+**How the jobs relate.** Parate clears the pathway. NAM transmits through it. GAA builds what has to hold. Neuroformation explains why any of it works. The Grid says where you are while it happens.
+
+> Adapted does not mean less. It means built from what is real.
 
 **The governing rule:** *Architecture fixed. Vocabulary flexes.* The same structure carries across human performance, AI systems, and formation work. The words change to fit the room. The structure underneath does not.
 

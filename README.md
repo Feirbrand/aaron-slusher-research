@@ -48,8 +48,11 @@ Some underlying research substrates remain unpublished for safety, IP, and devel
 | Pathway-clearing method | The Parate Process™ | Active |
 | Developmental system | Ground. Ascent. Altitude.™ | Active |
 | Governing design principle + output state | Adapted Architecture | Open-use descriptor · not trademarked |
+| Output state | Adaptive Coherence | Orientation only |
 | Bridge / transduction | Tacit-to-Technical Transduction™ (TTT) | Public |
-| Cross-substrate thesis | UNICA | Staged public |
+| Cross-substrate thesis | UNICA | Public · theoretical |
+
+> Adapted does not mean less. It means built from what is real.
 
 Architecture is never a seller and never sits in a table with the brands as if it were one — it's what the brands apply, not a peer to them. See below for where the work reaches people.
 
@@ -78,10 +81,11 @@ aaron-slusher-research/
 │   ├── neural-access-method/
 │   ├── parate-process/
 │   ├── ground-ascent-altitude/
-│   └── adapted-architecture/
+│   ├── adapted-architecture/
+│   └── adaptive-coherence/
 ├── cross-substrate/
 │   ├── ttt/                    ← cross-substrate transduction, filed here not in architecture/
-│   └── unica/                  ← to follow
+│   └── unica/
 ├── docs/                       ← Quarto site (GitHub Pages source)
 │   ├── archive/
 │   ├── assets/

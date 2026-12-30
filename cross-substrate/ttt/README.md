@@ -1,8 +1,9 @@
 # Tacit-to-Technical Transduction™ (TTT)
 
-**Status:** Public. Full technical report in preparation.
+**Status:** Public.
 **Historical publication-record chronology:** Neuroformation naming-chain entry: March 14, 2026; NFA-component filing: May 19, 2026; *Instinct into Infrastructure* published: June 11, 2026 on aaronslusher.com (now The Parate Process). These project-record dates are not independent priority or first-use assertions.
 **Part of:** [Neural Formation Architecture](../../architecture/neural-formation-architecture/)
+**Related:** [Cross-Substrate](../) · [UNICA](../unica/)
 
 ---
 
@@ -46,12 +47,6 @@ ASFA investigates and hardens candidate mechanisms; surviving material may be pr
 ## Further reading
 
 The historical publication record identifies *"Instinct into Infrastructure"* as the June 11, 2026 public essay on aaronslusher.com (now The Parate Process): [aaronslusher.com/p/instinct-into-infrastructure](https://www.aaronslusher.com/p/instinct-into-infrastructure)
-
-## Paper
-
-**Forthcoming.** DOI will be issued through Zenodo on publication, following the same pattern as [Neuroformation™ v1.0](https://doi.org/10.5281/zenodo.19197818).
-
----
 
 **Trademark notice:** ™ denotes a claimed common-law mark. No claim of federal registration is made or implied.
 
