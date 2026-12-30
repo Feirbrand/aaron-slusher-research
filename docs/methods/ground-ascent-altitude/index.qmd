@@ -34,6 +34,8 @@ GAA is not the property of a single product or cohort.
 
 The structure was in use before it had this name: it appears in print in February 2026, published in the Elevation Grid™ paper as the row organization under that framework's nine positions. July 28, 2026 is when it was named and elevated to a first-class component — not the date it was created.
 
+Published source: [The Elevation Grid v1.1](https://doi.org/10.5281/zenodo.18790842).
+
 ---
 
 *Aaron M. Slusher · ORCID 0009-0000-9923-3207*

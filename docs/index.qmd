@@ -36,7 +36,7 @@ The work began as a pattern of practice before it became a set of named framewor
 ---
 
 ### Adapted Architecture
-*Output state — the structure built from what is actually present*
+*Governing design principle and output state: start with what is real, and let the problem determine the tool*
 Open-use descriptor · Not trademarked · [Read →](methods/adapted-architecture/index.qmd)
 
 > Adapted does not mean less. It means built from what is real.

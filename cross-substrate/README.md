@@ -6,7 +6,7 @@ This folder holds objects whose defining job is crossing between substrates — 
 
 ## Why these objects aren't under `architecture/`
 
-Each object in `architecture/` has its own job within one substrate at a time — Neuroformation explains formation, the Grid locates, NAM transmits, and so on. The objects here don't work that way. Their job is the crossing itself. See `architecture/README.md`'s object-class table for how this folder's members are classified relative to everything else.
+Each object in `architecture/` has its own functional role, and that role can be applied in more than one domain: Neuroformation explains formation, the Grid locates, NAM transmits, and so on. The objects here differ in function, not in where they may be used: the crossing between substrates is itself their subject. See `architecture/README.md`'s object-class table for how this folder's members are classified relative to everything else.
 
 ## What's here
 

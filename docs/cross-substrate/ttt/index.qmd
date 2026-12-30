@@ -20,7 +20,11 @@ TTT is a two-way transduction framework. Forward, it explains how practitioner p
 
 TTT is filed under Cross-Substrate because its job is the crossing itself: practitioner intelligence to technical architecture and back. It can operate very early (origin mode, transducing formed practitioner judgment directly) and it does not run last.
 
-Its technical research and implementation route through VGS; its application scope spans all three expressions of the work (human performance, AI systems, formation work).
+Its technical research lane is VGS, which is not a fixed publishing destination. Its application scope spans all three expressions of the work (human performance, AI systems, formation work).
+
+## Further Reading
+
+*Instinct into Infrastructure*, a public essay dated June 11, 2026: [aaronslusher.com/p/instinct-into-infrastructure](https://www.aaronslusher.com/p/instinct-into-infrastructure)
 
 ## What It Is Not
 

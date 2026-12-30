@@ -5,15 +5,15 @@ title: "Elevation Grid™"
 
 # Elevation Grid™
 
-**Published methodology. DOI: [10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842)**
+**Published coordinate framework. DOI: [10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842)**
 
 ---
 
 ## What It Is
 
-Elevation Grid™ is a coordinate map for locating where an adaptive system currently sits — and what it needs to move from where it is to where it needs to be.
+Elevation Grid™ is a coordinate map for locating where an adaptive system currently sits and where obstruction or instability appears.
 
-It provides a structured way to assess current position, identify constraints, and map a path that works with the system's actual architecture rather than against it.
+It gives a structured way to locate current position and constraints. It does not prescribe what to do.
 
 ---
 
@@ -41,12 +41,12 @@ These are not sequential steps. Each object answers a different question and pro
 | Neural Access Method™ | How does a usable correction get through? | An intervention delivered |
 | Adapted Architecture | What should be built from the actual terrain? | A structure fitted to present constraints |
 
-The Elevation Grid's structure maps isomorphically to the Synoetic OS 3×3 cognitive architecture documented in [synoeticos-public](https://github.com/Feirbrand/synoeticos-public).
+The Elevation Grid's 3×3 structure can be compared with the Synoetic OS™ 3×3 cognitive architecture documented in [synoeticos-public](https://github.com/Feirbrand/synoeticos-public). The comparison is of structure only. It does not establish that the substrates or their mechanisms are equivalent, and it does not assert independent discovery or priority.
 
 ---
 
 ## Protected Status
-Elevation Grid™ is a protected methodology mark of Aaron M. Slusher. The paper's registered publication record carries no creator affiliation and is licensed CC BY 4.0.
+Elevation Grid™ is a claimed common-law mark of Aaron M. Slusher, a coordinate framework. The paper's registered publication record carries no creator affiliation and is licensed CC BY 4.0.
 
 ---
 

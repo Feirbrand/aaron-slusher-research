@@ -10,9 +10,9 @@ This folder contains the public methodology layer for Aaron M. Slusher's researc
 
 | Method | Status | Public role |
 |---|---|---|
-| [Adapted Architecture](./adapted-architecture/) | Live — open-use descriptor | Public outcome frame |
-| [Adaptive Coherence](./adaptive-coherence/) | Orientation only — no DOI | Holding under pressure |
-| [Neuroformation™](./neuroformation/) | Published · [DOI: 10.5281/zenodo.19197818](https://doi.org/10.5281/zenodo.19197818) | Core methodology |
+| [Adapted Architecture](./adapted-architecture/) | Open-use descriptor | Design principle and output state |
+| [Adaptive Coherence](./adaptive-coherence/) | Orientation only | Holding under pressure |
+| [Neuroformation™](./neuroformation/) | Published · [DOI: 10.5281/zenodo.19197818](https://doi.org/10.5281/zenodo.19197818) | Governing methodology |
 | [Elevation Grid™](./elevation-grid/) | Published · [DOI: 10.5281/zenodo.18790842](https://doi.org/10.5281/zenodo.18790842) | Coordinate map |
 | [Neural Access Method™](./neural-access-method/) | Published · [DOI: 10.5281/zenodo.20420366](https://doi.org/10.5281/zenodo.20420366) | Transmission protocol |
 | [Ground. Ascent. Altitude.™](./ground-ascent-altitude/) | Active | Developmental system |

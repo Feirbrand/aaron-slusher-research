@@ -48,6 +48,8 @@ The structure was in use before it had this name. It appears in print in Februar
 
 July 28, 2026 was the date it was named and elevated to a first-class component — not the date it was created. The pattern was recognized, not invented.
 
+Published source: [The Elevation Grid v1.1](https://doi.org/10.5281/zenodo.18790842).
+
 ---
 
 **Trademark notice:** ™ denotes a claimed common-law mark. No claim of federal registration is made or implied.

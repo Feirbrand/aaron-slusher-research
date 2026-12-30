@@ -1,8 +1,16 @@
 # Adapted Architecture
 
-**Open-use descriptor. Released April 21, 2026. Intentionally not trademarked.**
+**Governing design principle and output state. Open-use descriptor. Released April 21, 2026. Intentionally not trademarked.**
 
 > Adapted does not mean less. It means built from what is real.
+
+---
+
+## Governing design principle
+
+Start with what is real. Read the person or system, the task, the environment, and the current state. Preserve what matters, then select, build, simplify, sequence, and adapt the work around present terrain. The problem gets to determine the tool.
+
+The structure that results is the output state. It becomes part of the current terrain and is read again when the person, task, or environment changes.
 
 ---
 
@@ -29,7 +37,7 @@ Whether that structure holds under pressure is a separate question: see [Adaptiv
 
 Adapted Architecture is intentionally available. It is a descriptor, not a product. Anyone working with adaptive systems — rehab clinicians, coaches, teachers, IEP teams, AI safety practitioners, researchers — can use it.
 
-The underlying methodology (how Adapted Architecture is built, mapped, and accessed) is Neuroformation™, which is protected. The outcome frame is open.
+Neuroformation™ explains formation, the Elevation Grid™ locates, and Neural Access Method™ transmits; each of those carries its own claimed mark. The design principle and its name are open.
 
 ---
 

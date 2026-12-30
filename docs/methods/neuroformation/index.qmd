@@ -11,14 +11,14 @@ title: "Neuroformation™"
 
 ## What It Is
 
-Neuroformation™ is the core methodology for how an adaptive system forms and holds its Adapted Architecture. It describes the processes of neuroplasticity, learning, and adaptation that underpin the system's ability to build and maintain its structure in response to environmental interactions.
+Neuroformation™ is the governing methodology within Neural Formation Architecture. It describes how an adaptive system forms, holds, and reorganizes its architecture under real pressure.
 
 ---
 
 ## Canonical Paper
 
-**Neuroformation™ v1.0: A Unified Theory of Adaptive System Architecture**  
-Aaron M. Slusher · Achieve Peak Performance · March 15, 2026
+**Neuroformation™ v1.0: A Methodology for Building Resilience in Adaptive Systems**  
+Aaron M. Slusher · Achieve Peak Performance · March 24, 2026
 [DOI: 10.5281/zenodo.19197818](https://doi.org/10.5281/zenodo.19197818)
 
 ---

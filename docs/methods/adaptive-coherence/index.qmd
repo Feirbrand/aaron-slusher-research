@@ -18,7 +18,7 @@ Adaptive Coherence asks whether a structure that has already been built can pres
 ## What It Is Not
 
 - Not resilience engineering
-- Not robustness
+- Not robustness, a build spec, or a validated test
 - Not a peer framework to Adapted Architecture — it presupposes AA already exists
 - Not a methodology, coordinate map, or transmission protocol
 

@@ -14,7 +14,11 @@ UNICA is orthogonal to the architecture objects. It is not a step in a sequence 
 
 ## Related
 
-[Cross-Substrate](../) · [Neural Formation Architecture](../../architecture/neural-formation-architecture/)
+[Cross-Substrate](../) · [Tacit-to-Technical Transduction™ (TTT)](../ttt/) · [Neural Formation Architecture](../../architecture/neural-formation-architecture/)
+
+## Lineage
+
+The concept is referenced in [Mythopoeic Intelligence Agents v1.0](https://doi.org/10.5281/zenodo.17770533). That is a citation lineage, not proof of the thesis.
 
 ## What It Is Not
 

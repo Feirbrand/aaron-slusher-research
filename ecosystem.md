@@ -68,7 +68,7 @@ Affiliation and license are per-work, following each work's own registered Zenod
 | Paper type | Repo | DOI source |
 |---|---|---|
 | Methodology / formation architecture | `aaron-slusher-research` | Minted from this repo, or mirrored here from its release repo — see `PUBLICATIONS.md` for each work's actual registered affiliation |
-| AI-resilience / VGS technical | `synoeticos-public` | Minted from that repo |
+| AI-resilience / technical R&D | The repo opened for the work (`synoeticos-public` for VGS works) | Per the work's own registered record |
 | APP coaching / field application | APP repo (future) | Minted from APP repo |
 
 **Registered-record note:** Neuroformation™ and Elevation Grid™ each carry their own registered affiliation and license (see `PUBLICATIONS.md`) — not a shared VGS-wide default. NAM remains the personal methodology paper listed above.

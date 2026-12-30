@@ -8,7 +8,7 @@
 
 Neuroformation™ is the governing methodology within Neural Formation Architecture. It describes how an adaptive system forms, holds, and reorganizes its architecture under real pressure.
 
-The pattern ran unnamed across a lifetime of applied work — military service, physical recovery, combat sport, performance coaching, adaptive athletics, neurotrauma rehabilitation. The same mechanism kept appearing: under sufficient pressure, analytical pathways become blocked, and correction only lands when it routes through what the system has already built. The historical publication record documents a March 14, 2026 naming entry for the methodology; this does not assert independent priority or first use.
+The pattern ran unnamed across a lifetime of applied work: military service, physical recovery, combat sport, performance coaching, adaptive athletics, and neurotrauma rehabilitation. The recurring practitioner observation was that under heavy pressure, analytical routes can become harder to use, and a correction tends to land more readily when it uses what the system has already built. This is an observation from practice, not an established causal law. The historical publication record documents a March 14, 2026 naming entry for the methodology; this does not assert independent priority or first use.
 
 The five-layer architecture (Substrate → Signal → Learning → Identity → Purpose) describes the levels at which formation and fracture occur. Each layer has coordinate markers. Each layer has access points. The Elevation Grid™ maps position within this architecture. The Neural Access Method™ delivers correction through it.
 

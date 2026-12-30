@@ -28,7 +28,7 @@ It works in two modes:
 
 TTT converts. NAM delivers.
 
-**Routing and scope — two different facts.** TTT is a shared NFA-family object by architecture and identity, the same as every other component on this page. Its application scope is all three expressions of the work — human performance, AI systems, and formation work. Separately, its technical research and implementation route through VGS: applied AI frameworks, published research, the codex. That describes where technical research goes, not who TTT belongs to.
+**Routing and scope are two different facts.** TTT is a shared NFA-family object by architecture and identity, the same as every other component on this page. Its application scope is all three expressions of the work: human performance, AI systems, and formation work. Separately, its technical research lane is VGS. That is where technical research is worked, not a fixed publishing destination: each work's repository, affiliation, and license follow the work itself.
 
 ## What it is not
 
